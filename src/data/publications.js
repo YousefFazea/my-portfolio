@@ -3,6 +3,18 @@
 export const publications = [
   {
     selected: false,
+    type: 'Conference Paper',
+    year: 2026,
+    title:
+      'Comparative Evaluation of Machine Learning Models for Lithium-Ion Battery State-of-Health Estimation Using NASA Aging Data',
+    authors: 'Yousef Fazea, Yousef Sardahi, and Asad Salem',
+    venue:
+      '2026 IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings), Mt. Pleasant, MI, USA, 2026, doi: 10.1109/AIBThings71029.2026.11771198',
+    status: 'Published',
+    url: 'https://ieeexplore.ieee.org/abstract/document/11771198',
+  },
+  {
+    selected: false,
     type: 'Journal Article',
     year: 2026,
     title:
