@@ -31,11 +31,11 @@ export const publications = [
     year: 2026,
     title:
       'Performance Evaluation of Machine Learning Models for Real-Time Anomaly Detection in MQTT-Based IoT Networks',
-    authors: 'S. Vyas, A. Sukhanova, and Yousef Fazea',
+    authors: 'Shival Vyas, Anastasia Sukhanova, and Yousef Fazea',
     venue:
-      'IEEE Conference on Secure and Trustworthy Cyberinfrastructure for IoT and Microelectronics, Houston, TX, USA, 2026',
-    status: 'Accepted',
-    url: '',
+      '2026 IEEE 2nd International Conference on Secure IoT, Assured and Trusted Computing (SATC), Houston, TX, USA, 2026, doi: 10.1109/SATC69565.2026.11542544',
+    status: 'Published',
+    url: 'https://ieeexplore.ieee.org/abstract/document/11542544',
   },
   {
     selected: false,
